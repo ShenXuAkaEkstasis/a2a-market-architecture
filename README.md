@@ -78,3 +78,7 @@ For the full curated list of verified publications, see [Publications](publicati
 Suggested citation: Xu, Shen. *Agentic Commerce Market Architecture: Unified Research Framework*. Working v1.0, October 2026.
 
 © 2026 Shen Xu · [CC BY 4.0](LICENSE)
+
+## Editorial publications and contributed articles
+
+- **December 2026 | The European Business Review — Shen Xu.** [How AI Agents Could Shift Competition From Product Breadth to Demand Precision](https://www.europeanbusinessreview.com/how-ai-agents-could-shift-competition-from-product-breadth-to-demand-precision/). Editorially accepted, author-contributed business strategy article exploring how AI-mediated demand matching may shift competition from product breadth toward demand precision, with implications for product strategy, segmentation, positioning and business models. Publication confirmed by the commissioning editor on December 14, 2026 (London time); not a media interview or academic peer-reviewed paper.
