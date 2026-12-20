@@ -54,6 +54,7 @@ This third-party work addresses the narrow issue of historical memory versus cur
 
 ### Chinese-language articles
 
+- 2026-12-20 · Alibaba Cloud · [从智能体搜索到智能体商业：ASO、DAE 与 A2A Commerce 的整合理论框架](https://developer.aliyun.com/article/1802229) — An integrated theoretical framework connecting Agentic Search Optimization (ASO), Decision Authority Economy (DAE), and Agent-to-Agent Commerce through discovery, decision authority, and commercial execution.
 - 2026-12-20 · Alibaba Cloud · [从 ChatGPT for Marketing 看营销行业的价值重构：判断力、匹配能力与专业溢价](https://developer.aliyun.com/article/1802219) — How shared AI workflows may change agency pricing, professional judgment and the ability to match resources to demand at scale.
 - 2026-12-18 (updated 2026-12-19) · Tencent Cloud · [AI 获客能比客户的第一封询价邮件早多久？](https://cloud.tencent.com/developer/article/2815353) — How early can a seller detect buying intent, and when has the buyer already shortlisted suppliers?
 - 2026-12-17 · Alibaba Cloud · [从2026年关键行业节点看2027年A2A商务：基础设施演进、商业竞争与决策权迁移](https://developer.aliyun.com/article/1800762) — A 2027 outlook on agent commerce infrastructure, trust and the delegation of commercial decisions.
