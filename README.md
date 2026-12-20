@@ -55,6 +55,8 @@ ResearchGate publication indexing should not be confused with an author-controll
 
 ### Chinese-language community author profiles
 
+[November–December 2026 articles on Alibaba Cloud and Tencent Cloud](publications.md#chinese-language-articles)
+
 - [Alibaba Cloud Developer Community — 徐慎](https://developer.aliyun.com/profile/wbmctbb4lwe4q)
 - [Tencent Cloud Developer Community — 徐慎Ekstasis (main article archive)](https://cloud.tencent.com/developer/user/12686874/articles)
 
