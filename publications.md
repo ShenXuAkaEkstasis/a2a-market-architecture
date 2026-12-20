@@ -52,6 +52,17 @@ This third-party work addresses the narrow issue of historical memory versus cur
 - **Tencent Cloud Developer Community:** [徐慎Ekstasis — main article archive](https://cloud.tencent.com/developer/user/12686874/articles) — ongoing Chinese-language articles on ASO, Decision Authority and Agentic Commerce.
 - **Huawei Cloud Community:** author-profile URL not yet independently verified; intentionally omitted to avoid misattribution.
 
+### Chinese-language articles
+
+- 2026-12-18 (updated 2026-12-19) · Tencent Cloud · [AI 获客能比客户的第一封询价邮件早多久？](https://cloud.tencent.com/developer/article/2815353) — How early can a seller detect buying intent, and when has the buyer already shortlisted suppliers?
+- 2026-12-17 · Alibaba Cloud · [从2026年关键行业节点看2027年A2A商务：基础设施演进、商业竞争与决策权迁移](https://developer.aliyun.com/article/1800762) — A 2027 outlook on agent commerce infrastructure, trust and the delegation of commercial decisions.
+- 2026-12-16 · Tencent Cloud · [AI Agent时代的商业竞争：从产品功能广度到需求匹配精度](https://cloud.tencent.com/developer/article/2813176) — How lower matching costs may shift competition toward serving specific needs.
+- 2026-12-11 · Alibaba Cloud · [2027年AI商业与营销的五大趋势：当Agent开始参与商业决策](https://developer.aliyun.com/article/1797805) — Five scenarios for agent participation in commerce, brand choice and marketing attribution.
+- 2026-12-10 · Tencent Cloud · [AI 时代的创业逻辑：先定义商业问题，再决定产品形态](https://cloud.tencent.com/developer/article/2807640) — Choosing a product format after identifying the business problem.
+- 2026-11-27 · Alibaba Cloud · [AI与社区，真的会成为未来的两个中心吗？](https://developer.aliyun.com/article/1790851) — How people, communities and AI agents share decision authority.
+- 2026-11-27 · Tencent Cloud · [AI 专业中间层正在形成：一个尚未被充分认识的商业市场](https://cloud.tencent.com/developer/article/2796164) — Specialist services between foundation models and user interfaces, including identity and consent.
+- 2026-11-19 · Tencent Cloud · [ChatGPT既能投广告，又允许商家入驻：GEO和数字营销将发生什么变化？](https://cloud.tencent.com/developer/article/2788867) — How paid advertising, organic recommendations and merchant participation interact.
+
 ## Attribution and evidence
 See also [Technical Contributions & Agent Ecosystem](technical-contributions.md) and [Awards, Recognition & Media Coverage](recognition-and-media.md).
 
