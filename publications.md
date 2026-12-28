@@ -65,6 +65,10 @@ This third-party work addresses the narrow issue of historical memory versus cur
 - 2026-11-27 · Tencent Cloud · [AI 专业中间层正在形成：一个尚未被充分认识的商业市场](https://cloud.tencent.com/developer/article/2796164) — Specialist services between foundation models and user interfaces, including identity and consent.
 - 2026-11-19 · Tencent Cloud · [ChatGPT既能投广告，又允许商家入驻：GEO和数字营销将发生什么变化？](https://cloud.tencent.com/developer/article/2788867) — How paid advertising, organic recommendations and merchant participation interact.
 
+## Third-party expert commentary
+
+- **December 28, 2026 | Vyara Stefcheva / Egorithms** — [Will Websites Survive If AI Agents Shop for Us? What the Experts Think](https://stefcheva.com/en/will-websites-matter-ai-agents/) · [Egorithms English explainer](https://egorithms.com/will-websites-matter-ai-agents-explained/). Shen Xu is featured by name as an independent AI visibility researcher, with a LinkedIn backlink in both English articles. His HARO contribution distinguishes search-driven shopping, where personal AI agents may become the primary shopping interface, from discovery-driven shopping, where consumers may continue to browse directly. See the [attributed passage](https://stefcheva.com/en/will-websites-matter-ai-agents/#dissent) and [expert listing](https://stefcheva.com/en/will-websites-matter-ai-agents/#experts). Original English pages verified December 29, 2026; this is third-party expert commentary from one editorial project, not a peer-reviewed publication or independent validation of ASO or A2A Commerce.
+
 ## Attribution and evidence
 See also [Technical Contributions & Agent Ecosystem](technical-contributions.md) and [Awards, Recognition & Media Coverage](recognition-and-media.md).
 
