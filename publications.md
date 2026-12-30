@@ -54,6 +54,9 @@ This third-party work addresses the narrow issue of historical memory versus cur
 
 ### Chinese-language articles
 
+- 2026-12-30 · Tencent Cloud · [当AI智能体替我们购物，企业网站还有存在的必要吗？——来自327位行业专家的趋势观察](https://developer.cloud.tencent.com/article/2825628) — Discusses findings from an industry discussion and the author's contribution on shopping scenarios, changing website roles, AI visibility, recommendations, conversion, and trust.
+- 2026-12-29 · Alibaba Cloud · [从 Fetch.ai 到 Solace Agent Mesh：开放智能体市场与企业级智能体网络的两条发展路径](https://developer.aliyun.com/article/1807705) — Compares open agent discovery and enterprise agent orchestration, examining the prospects for selectively open A2A ecosystems and the role of governance and ecosystem capabilities.
+- 2026-12-23 · Tencent Cloud · [企业级 AI Agent 的架构设计：理想交互与现实组织之间的矛盾](https://developer.cloud.tencent.com/article/2818813) — Examines shared enterprise context, dynamic authorization, conflicting instructions and layered governance in enterprise agent architecture.
 - 2026-12-20 · Alibaba Cloud · [从智能体搜索到智能体商业：ASO、DAE 与 A2A Commerce 的整合理论框架](https://developer.aliyun.com/article/1802229) — An integrated theoretical framework connecting Agentic Search Optimization (ASO), Decision Authority Economy (DAE), and Agent-to-Agent Commerce through discovery, decision authority, and commercial execution.
 - 2026-12-20 · Alibaba Cloud · [从 ChatGPT for Marketing 看营销行业的价值重构：判断力、匹配能力与专业溢价](https://developer.aliyun.com/article/1802219) — How shared AI workflows may change agency pricing, professional judgment and the ability to match resources to demand at scale.
 - 2026-12-18 (updated 2026-12-19) · Tencent Cloud · [AI 获客能比客户的第一封询价邮件早多久？](https://cloud.tencent.com/developer/article/2815353) — How early can a seller detect buying intent, and when has the buyer already shortlisted suppliers?
