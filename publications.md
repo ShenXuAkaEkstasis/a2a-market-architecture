@@ -54,6 +54,7 @@ This third-party work addresses the narrow issue of historical memory versus cur
 
 ### Chinese-language articles
 
+- 2026-12-30 · Alibaba Cloud · [从ACO、AAIO到B2A与A2A：AI智能体时代的商业模式正在发生什么变化？](https://developer.aliyun.com/article/1808802) — Compares ACO, AAIO, B2A, and A2A through the changing role of AI agents in discovery, interaction, service delivery, and commerce, with attention to decision authority, trust, and interoperability.
 - 2026-12-30 · Tencent Cloud · [当AI智能体替我们购物，企业网站还有存在的必要吗？——来自327位行业专家的趋势观察](https://developer.cloud.tencent.com/article/2825628) — Discusses findings from an industry discussion and the author's contribution on shopping scenarios, changing website roles, AI visibility, recommendations, conversion, and trust.
 - 2026-12-29 · Alibaba Cloud · [从 Fetch.ai 到 Solace Agent Mesh：开放智能体市场与企业级智能体网络的两条发展路径](https://developer.aliyun.com/article/1807705) — Compares open agent discovery and enterprise agent orchestration, examining the prospects for selectively open A2A ecosystems and the role of governance and ecosystem capabilities.
 - 2026-12-23 · Tencent Cloud · [企业级 AI Agent 的架构设计：理想交互与现实组织之间的矛盾](https://developer.cloud.tencent.com/article/2818813) — Examines shared enterprise context, dynamic authorization, conflicting instructions and layered governance in enterprise agent architecture.
